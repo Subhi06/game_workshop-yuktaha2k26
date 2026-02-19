@@ -1,0 +1,137 @@
+[gd_scene load_steps=27 format=3 uid="uid://bnoycnfexoot"]
+
+[ext_resource type="Texture2D" uid="uid://djbouyyo1gfiw" path="res://Assets/game_over.png" id="1_0o5rp"]
+[ext_resource type="Texture2D" uid="uid://h3y62guo4wa6" path="res://Assets/game over/ezgif-frame-001-removebg-preview.png" id="1_nm4t2"]
+[ext_resource type="Texture2D" uid="uid://dok143hva373a" path="res://Assets/game over/ezgif-frame-002-removebg-preview.png" id="2_745m4"]
+[ext_resource type="Texture2D" uid="uid://fqb7atqc57bd" path="res://Assets/game over/ezgif-frame-003-removebg-preview.png" id="3_kjrwi"]
+[ext_resource type="Texture2D" uid="uid://ck3cygkldcqpf" path="res://Assets/game over/ezgif-frame-004-removebg-preview.png" id="4_olga5"]
+[ext_resource type="Texture2D" uid="uid://d1201yqlgtu47" path="res://Assets/game over/ezgif-frame-005-removebg-preview.png" id="5_13ri0"]
+[ext_resource type="Texture2D" uid="uid://c21alaoya02ob" path="res://Assets/game over/ezgif-frame-006-removebg-preview.png" id="6_lmfuw"]
+[ext_resource type="Texture2D" uid="uid://by5sqotd83atg" path="res://Assets/game over/ezgif-frame-007-removebg-preview.png" id="7_k7c8f"]
+[ext_resource type="Texture2D" uid="uid://bdv6gdro023og" path="res://Assets/game over/ezgif-frame-008-removebg-preview.png" id="8_y0fv6"]
+[ext_resource type="Texture2D" uid="uid://cfdj3jgrbww6f" path="res://Assets/game over/ezgif-frame-009-removebg-preview.png" id="9_jhou3"]
+[ext_resource type="Texture2D" uid="uid://di3o4jqxtmkm7" path="res://Assets/game over/ezgif-frame-010-removebg-preview.png" id="10_3xhsb"]
+[ext_resource type="Texture2D" uid="uid://knikeskx61d6" path="res://Assets/game over/ezgif-frame-011-removebg-preview.png" id="11_7eg23"]
+[ext_resource type="Texture2D" uid="uid://4rirk301h66m" path="res://Assets/game over/ezgif-frame-012-removebg-preview.png" id="12_0o5rp"]
+[ext_resource type="Texture2D" uid="uid://vnvgor71xvcb" path="res://Assets/game over/ezgif-frame-013-removebg-preview.png" id="13_didoo"]
+[ext_resource type="Texture2D" uid="uid://dkou3fsv8f2qm" path="res://Assets/game over/ezgif-frame-014-removebg-preview.png" id="14_3xhsb"]
+[ext_resource type="Texture2D" uid="uid://5007ekhrdfyy" path="res://Assets/game over/ezgif-frame-015-removebg-preview.png" id="15_7eg23"]
+[ext_resource type="Texture2D" uid="uid://cpayqxme2nm51" path="res://Assets/game over/ezgif-frame-016-removebg-preview.png" id="16_0o5rp"]
+[ext_resource type="Texture2D" uid="uid://btnpmg747t53b" path="res://Assets/game over/ezgif-frame-017-removebg-preview.png" id="17_didoo"]
+[ext_resource type="Texture2D" uid="uid://cyrrigllhdrlt" path="res://Assets/game over/ezgif-frame-018-removebg-preview.png" id="18_psfuu"]
+[ext_resource type="Texture2D" uid="uid://dxld0vhhnuhn1" path="res://Assets/game over/ezgif-frame-019-removebg-preview.png" id="19_pi44w"]
+[ext_resource type="Texture2D" uid="uid://b4et3rek4sqn5" path="res://Assets/game over/ezgif-frame-020-removebg-preview.png" id="20_x5j47"]
+[ext_resource type="Texture2D" uid="uid://dnic458g2oj04" path="res://Assets/game over/ezgif-frame-021-removebg-preview.png" id="21_lek4k"]
+[ext_resource type="FontFile" uid="uid://buds60cdisdds" path="res://Assets/Fonts/GridHunter-gw8D5.otf" id="22_28kla"]
+[ext_resource type="Script" uid="uid://c8hyxr2pp8vdj" path="res://start.gd" id="23_7eg23"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_psfuu"]
+animations = [{
+"frames": [{
+"duration": 1.3,
+"texture": ExtResource("1_nm4t2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_745m4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_kjrwi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_olga5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_13ri0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lmfuw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lmfuw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_k7c8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_y0fv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jhou3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3xhsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7eg23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0o5rp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_didoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_3xhsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7eg23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_0o5rp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_didoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_psfuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_pi44w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_x5j47")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_lek4k")
+}],
+"loop": true,
+"name": &"default",
+"speed": 11.0
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vqq83"]
+bg_color = Color(0, 0, 0, 0.552941)
+
+[node name="game_over" type="Node2D"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -880.0
+offset_top = -498.0
+offset_right = 2526.0
+offset_bottom = 1439.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_0o5rp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(911, 490)
+sprite_frames = SubResource("SpriteFrames_psfuu")
+autoplay = "default"
+frame_progress = 0.904805
+
+[node name="exit" type="Button" parent="AnimatedSprite2D"]
+offset_left = -103.0
+offset_top = 186.0
+offset_right = 120.0
+offset_bottom = 281.0
+theme_override_fonts/font = ExtResource("22_28kla")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_vqq83")
+text = "GO ↲"
+script = ExtResource("23_7eg23")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="AnimatedSprite2D/exit" to="AnimatedSprite2D/exit" method="game_over_on_pressed"]
